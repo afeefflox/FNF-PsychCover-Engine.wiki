@@ -1,0 +1,11 @@
+=head1 Files Required
+
+You're going to need your arrow's .png and .xml files, they must have the same file name.
+
+=head1 Doing the deed
+
+Press 8 or Press 9 during a song to open the Character Editor.
+
+Press 8 is for dad (Opponent)
+Press 9 is for boyfriend (Player)
+
