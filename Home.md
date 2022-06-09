@@ -7,4 +7,4 @@ Welcome to the Psych Cover wiki!
 * Q: is there a new support lua
 > Read this
 * Q: How to added my arrow skins in Custom Character?
-> Read this
+> Read [this](https://github.com/afeefflox/FNF-PsychCover-Engine/wiki/Adding-a-Arrow-Skins)
