@@ -19,6 +19,7 @@ omg change lua character support :o (now you don't need made another make charac
 Adds a Lua Health icon with the specified tag, either in front or behind the characters.
 ## changeIcon(icon, character)
 * `icon` - icon to change (iconP1, iconP2, The Lua Health icon tag)
+* `character` - new icon name
 # Precache Lua Functions
 ## Precache Stage
 1. triggerEvent('Change Stage', precache stage name, '')
