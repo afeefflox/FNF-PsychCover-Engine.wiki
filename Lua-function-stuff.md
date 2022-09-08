@@ -24,5 +24,13 @@ Adds a Lua Health icon with the specified tag, either in front or behind the cha
 ## Precache Stage
 1. triggerEvent('Change Stage', precache stage name, '')
 2. triggerEvent('Change Stage', the orginal stage, '')
+## Precache Character
+addCharacterToList(name, type, isPlayer)
+For Lua Character
+addCharacterLuaToList(name, type, isPlayer)
+* `name` - character name
+* `type` - character type (boyfriend, gf, dad)
+* `isPlayer` - should character flip it?
+
 ## Explanation about Precache Stage
 so uhh this way I Precache Stage to make more smooth (basically it fine now STOP USING PRECACHE IMAGE GUYS!)
